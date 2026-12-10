@@ -1,0 +1,65 @@
+{
+  "selected_rows": 3894,
+  "valid_rows": 3894,
+  "empty_skills": 908,
+  "usable_net_salaries": 1445,
+  "hw3_salaries": 912,
+  "converted_gross": 461,
+  "converted_foreign": 114,
+  "checks": [
+    {
+      "check": "required_fields",
+      "failures": 0,
+      "action": "quarantine",
+      "reason": "source, положительный vacancy_id, name и role обязательны: иначе теряется идентичность вакансии."
+    },
+    {
+      "check": "publication_date",
+      "failures": 0,
+      "action": "quarantine",
+      "reason": "Дата публикации должна распознаться и не быть позже контрольной даты; ловит ошибки формата и будущие записи."
+    },
+    {
+      "check": "snapshot_date",
+      "failures": 393,
+      "action": "warning",
+      "reason": "Хронология snapshot_date относительно published_at проверяется отдельно; это вспомогательное поле с неуточнённой семантикой, поэтому аномалия не удаляет вакансию."
+    },
+    {
+      "check": "unique_vacancy",
+      "failures": 0,
+      "action": "quarantine",
+      "reason": "Пара source + vacancy_id уникальна: повторная строка завысила бы частоты и вес зарплаты."
+    },
+    {
+      "check": "skills_structure",
+      "failures": 0,
+      "action": "quarantine",
+      "reason": "Массив навыков отсортирован, уникален, не содержит пустых строк и не увеличился относительно исходных токенов."
+    },
+    {
+      "check": "salary_bounds",
+      "failures": 0,
+      "action": "salary_null",
+      "reason": "Указанные границы конечны, положительны и from <= to; иначе середина интервала не имеет смысла."
+    },
+    {
+      "check": "gross_known",
+      "failures": 0,
+      "action": "salary_null",
+      "reason": "При наличии суммы gross должен быть true/false: неизвестный налоговый статус нельзя угадывать."
+    },
+    {
+      "check": "currency_rate",
+      "failures": 0,
+      "action": "salary_null",
+      "reason": "Для указанной суммы нужен положительный курс на дату публикации, а не будущий курс."
+    },
+    {
+      "check": "salary_range",
+      "failures": 1,
+      "action": "salary_null",
+      "reason": "Рассчитанная рублёвая зарплата на руки находится в диапазоне 10 000-2 000 000; ловит ошибки масштаба и единиц."
+    }
+  ]
+}

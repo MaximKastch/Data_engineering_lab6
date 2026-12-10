@@ -1,0 +1,11 @@
+.venv/
+.runtime/
+__pycache__/
+*.py[cod]
+lakehouse/
+dist/
+spark-warehouse/
+derby.log
+.pytest_cache/
+data/it_vacancies_2024.csv
+~$*

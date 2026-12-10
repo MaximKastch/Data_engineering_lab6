@@ -1,0 +1,1667 @@
+{
+  "source": "s3://hh-lake/raw/it_vacancies_2024.csv",
+  "source_rows": 229388,
+  "selected_rows": 3894,
+  "vacancies_with_skills": 2986,
+  "min_salary_n": 20,
+  "salary_policy": {
+    "total": 3894,
+    "gross_true": 461,
+    "gross_false": 985,
+    "gross_unknown": 2448,
+    "invalid_bounds": 0,
+    "reversed_bounds": 0,
+    "missing_bounds": 2448,
+    "non_ruble": 2562,
+    "empty_skills": 908,
+    "usable_salary_n": 912,
+    "currencies": {
+      "(missing)": 2448,
+      "RUR": 1332,
+      "USD": 98,
+      "EUR": 15,
+      "KZT": 1
+    },
+    "definition": {
+      "currencies": [
+        "RUR",
+        "RUB"
+      ],
+      "gross": "false",
+      "salary": "midpoint of two positive bounds, otherwise the single positive bound",
+      "invalid": "exclude malformed, nonfinite, nonpositive or reversed present bounds",
+      "empty_salary": "excluded from medians and retained in vacancy frequencies",
+      "exclusion_counts": "overlapping categories"
+    }
+  },
+  "combination_counts": {
+    "1": 1269,
+    "2": 17801,
+    "3": 115118
+  },
+  "top_single_skills": [
+    {
+      "k": 1,
+      "skills": [
+        "python"
+      ],
+      "freq_all": 2857,
+      "salary_n": 709,
+      "median": 150000.0
+    },
+    {
+      "k": 1,
+      "skills": [
+        "postgresql"
+      ],
+      "freq_all": 1347,
+      "salary_n": 341,
+      "median": 170000.0
+    },
+    {
+      "k": 1,
+      "skills": [
+        "git"
+      ],
+      "freq_all": 943,
+      "salary_n": 275,
+      "median": 140000.0
+    },
+    {
+      "k": 1,
+      "skills": [
+        "docker"
+      ],
+      "freq_all": 834,
+      "salary_n": 204,
+      "median": 157500.0
+    },
+    {
+      "k": 1,
+      "skills": [
+        "sql"
+      ],
+      "freq_all": 792,
+      "salary_n": 231,
+      "median": 150000.0
+    },
+    {
+      "k": 1,
+      "skills": [
+        "django framework"
+      ],
+      "freq_all": 743,
+      "salary_n": 209,
+      "median": 145000.0
+    },
+    {
+      "k": 1,
+      "skills": [
+        "linux"
+      ],
+      "freq_all": 689,
+      "salary_n": 195,
+      "median": 140000.0
+    },
+    {
+      "k": 1,
+      "skills": [
+        "fastapi"
+      ],
+      "freq_all": 534,
+      "salary_n": 162,
+      "median": 175000.0
+    },
+    {
+      "k": 1,
+      "skills": [
+        "redis"
+      ],
+      "freq_all": 485,
+      "salary_n": 149,
+      "median": 175000.0
+    },
+    {
+      "k": 1,
+      "skills": [
+        "django"
+      ],
+      "freq_all": 369,
+      "salary_n": 112,
+      "median": 150000.0
+    }
+  ],
+  "salary_effects": {
+    "2": {
+      "eligible_combinations": 163,
+      "top_gains": [
+        {
+          "k": 2,
+          "skills": [
+            "asyncio",
+            "python"
+          ],
+          "base_skills": [
+            "python"
+          ],
+          "added_skill": "asyncio",
+          "freq": 129,
+          "base_freq": 2857,
+          "salary_n": 45,
+          "base_salary_n": 709,
+          "median": 340000.0,
+          "base_median": 150000.0,
+          "delta": 190000.0,
+          "delta_pct": 126.66666666666666,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "asyncio",
+            "postgresql"
+          ],
+          "base_skills": [
+            "postgresql"
+          ],
+          "added_skill": "asyncio",
+          "freq": 69,
+          "base_freq": 1347,
+          "salary_n": 36,
+          "base_salary_n": 341,
+          "median": 345000.0,
+          "base_median": 170000.0,
+          "delta": 175000.0,
+          "delta_pct": 102.94117647058823,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "clickhouse",
+            "python"
+          ],
+          "base_skills": [
+            "python"
+          ],
+          "added_skill": "clickhouse",
+          "freq": 129,
+          "base_freq": 2857,
+          "salary_n": 34,
+          "base_salary_n": 709,
+          "median": 300000.0,
+          "base_median": 150000.0,
+          "delta": 150000.0,
+          "delta_pct": 100.0,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "clickhouse",
+            "postgresql"
+          ],
+          "base_skills": [
+            "postgresql"
+          ],
+          "added_skill": "clickhouse",
+          "freq": 99,
+          "base_freq": 1347,
+          "salary_n": 29,
+          "base_salary_n": 341,
+          "median": 300000.0,
+          "base_median": 170000.0,
+          "delta": 130000.0,
+          "delta_pct": 76.47058823529412,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "kafka",
+            "postgresql"
+          ],
+          "base_skills": [
+            "postgresql"
+          ],
+          "added_skill": "kafka",
+          "freq": 145,
+          "base_freq": 1347,
+          "salary_n": 29,
+          "base_salary_n": 341,
+          "median": 300000.0,
+          "base_median": 170000.0,
+          "delta": 130000.0,
+          "delta_pct": 76.47058823529412,
+          "eligible": true
+        }
+      ],
+      "top_losses": [
+        {
+          "k": 2,
+          "skills": [
+            "git",
+            "html"
+          ],
+          "base_skills": [
+            "git"
+          ],
+          "added_skill": "html",
+          "freq": 35,
+          "base_freq": 943,
+          "salary_n": 20,
+          "base_salary_n": 275,
+          "median": 57500.0,
+          "base_median": 140000.0,
+          "delta": -82500.0,
+          "delta_pct": -58.92857142857143,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "git",
+            "javascript"
+          ],
+          "base_skills": [
+            "git"
+          ],
+          "added_skill": "javascript",
+          "freq": 86,
+          "base_freq": 943,
+          "salary_n": 30,
+          "base_salary_n": 275,
+          "median": 70000.0,
+          "base_median": 140000.0,
+          "delta": -70000.0,
+          "delta_pct": -50.0,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "c++",
+            "python"
+          ],
+          "base_skills": [
+            "python"
+          ],
+          "added_skill": "c++",
+          "freq": 69,
+          "base_freq": 2857,
+          "salary_n": 20,
+          "base_salary_n": 709,
+          "median": 80000.0,
+          "base_median": 150000.0,
+          "delta": -70000.0,
+          "delta_pct": -46.666666666666664,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "django framework",
+            "javascript"
+          ],
+          "base_skills": [
+            "django framework"
+          ],
+          "added_skill": "javascript",
+          "freq": 81,
+          "base_freq": 743,
+          "salary_n": 22,
+          "base_salary_n": 209,
+          "median": 90000.0,
+          "base_median": 145000.0,
+          "delta": -55000.0,
+          "delta_pct": -37.93103448275862,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "javascript",
+            "python"
+          ],
+          "base_skills": [
+            "python"
+          ],
+          "added_skill": "javascript",
+          "freq": 225,
+          "base_freq": 2857,
+          "salary_n": 61,
+          "base_salary_n": 709,
+          "median": 100000.0,
+          "base_median": 150000.0,
+          "delta": -50000.0,
+          "delta_pct": -33.33333333333333,
+          "eligible": true
+        }
+      ],
+      "top_gains_absolute": [
+        {
+          "k": 2,
+          "skills": [
+            "asyncio",
+            "python"
+          ],
+          "base_skills": [
+            "python"
+          ],
+          "added_skill": "asyncio",
+          "freq": 129,
+          "base_freq": 2857,
+          "salary_n": 45,
+          "base_salary_n": 709,
+          "median": 340000.0,
+          "base_median": 150000.0,
+          "delta": 190000.0,
+          "delta_pct": 126.66666666666666,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "asyncio",
+            "postgresql"
+          ],
+          "base_skills": [
+            "postgresql"
+          ],
+          "added_skill": "asyncio",
+          "freq": 69,
+          "base_freq": 1347,
+          "salary_n": 36,
+          "base_salary_n": 341,
+          "median": 345000.0,
+          "base_median": 170000.0,
+          "delta": 175000.0,
+          "delta_pct": 102.94117647058823,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "clickhouse",
+            "python"
+          ],
+          "base_skills": [
+            "python"
+          ],
+          "added_skill": "clickhouse",
+          "freq": 129,
+          "base_freq": 2857,
+          "salary_n": 34,
+          "base_salary_n": 709,
+          "median": 300000.0,
+          "base_median": 150000.0,
+          "delta": 150000.0,
+          "delta_pct": 100.0,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "clickhouse",
+            "postgresql"
+          ],
+          "base_skills": [
+            "postgresql"
+          ],
+          "added_skill": "clickhouse",
+          "freq": 99,
+          "base_freq": 1347,
+          "salary_n": 29,
+          "base_salary_n": 341,
+          "median": 300000.0,
+          "base_median": 170000.0,
+          "delta": 130000.0,
+          "delta_pct": 76.47058823529412,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "kafka",
+            "postgresql"
+          ],
+          "base_skills": [
+            "postgresql"
+          ],
+          "added_skill": "kafka",
+          "freq": 145,
+          "base_freq": 1347,
+          "salary_n": 29,
+          "base_salary_n": 341,
+          "median": 300000.0,
+          "base_median": 170000.0,
+          "delta": 130000.0,
+          "delta_pct": 76.47058823529412,
+          "eligible": true
+        }
+      ],
+      "top_losses_absolute": [
+        {
+          "k": 2,
+          "skills": [
+            "git",
+            "html"
+          ],
+          "base_skills": [
+            "git"
+          ],
+          "added_skill": "html",
+          "freq": 35,
+          "base_freq": 943,
+          "salary_n": 20,
+          "base_salary_n": 275,
+          "median": 57500.0,
+          "base_median": 140000.0,
+          "delta": -82500.0,
+          "delta_pct": -58.92857142857143,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "git",
+            "javascript"
+          ],
+          "base_skills": [
+            "git"
+          ],
+          "added_skill": "javascript",
+          "freq": 86,
+          "base_freq": 943,
+          "salary_n": 30,
+          "base_salary_n": 275,
+          "median": 70000.0,
+          "base_median": 140000.0,
+          "delta": -70000.0,
+          "delta_pct": -50.0,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "c++",
+            "python"
+          ],
+          "base_skills": [
+            "python"
+          ],
+          "added_skill": "c++",
+          "freq": 69,
+          "base_freq": 2857,
+          "salary_n": 20,
+          "base_salary_n": 709,
+          "median": 80000.0,
+          "base_median": 150000.0,
+          "delta": -70000.0,
+          "delta_pct": -46.666666666666664,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "django framework",
+            "javascript"
+          ],
+          "base_skills": [
+            "django framework"
+          ],
+          "added_skill": "javascript",
+          "freq": 81,
+          "base_freq": 743,
+          "salary_n": 22,
+          "base_salary_n": 209,
+          "median": 90000.0,
+          "base_median": 145000.0,
+          "delta": -55000.0,
+          "delta_pct": -37.93103448275862,
+          "eligible": true
+        },
+        {
+          "k": 2,
+          "skills": [
+            "javascript",
+            "python"
+          ],
+          "base_skills": [
+            "python"
+          ],
+          "added_skill": "javascript",
+          "freq": 225,
+          "base_freq": 2857,
+          "salary_n": 61,
+          "base_salary_n": 709,
+          "median": 100000.0,
+          "base_median": 150000.0,
+          "delta": -50000.0,
+          "delta_pct": -33.33333333333333,
+          "eligible": true
+        }
+      ]
+    },
+    "3": {
+      "eligible_combinations": 192,
+      "top_gains": [
+        {
+          "k": 3,
+          "skills": [
+            "asyncio",
+            "postgresql",
+            "python"
+          ],
+          "base_skills": [
+            "postgresql",
+            "python"
+          ],
+          "added_skill": "asyncio",
+          "freq": 68,
+          "base_freq": 1306,
+          "salary_n": 36,
+          "base_salary_n": 321,
+          "median": 345000.0,
+          "base_median": 175000.0,
+          "delta": 170000.0,
+          "delta_pct": 97.14285714285714,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "fastapi",
+            "python",
+            "rabbitmq"
+          ],
+          "base_skills": [
+            "fastapi",
+            "python"
+          ],
+          "added_skill": "rabbitmq",
+          "freq": 71,
+          "base_freq": 508,
+          "salary_n": 20,
+          "base_salary_n": 149,
+          "median": 320000.0,
+          "base_median": 175000.0,
+          "delta": 145000.0,
+          "delta_pct": 82.85714285714286,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "clickhouse",
+            "postgresql",
+            "python"
+          ],
+          "base_skills": [
+            "postgresql",
+            "python"
+          ],
+          "added_skill": "clickhouse",
+          "freq": 99,
+          "base_freq": 1306,
+          "salary_n": 29,
+          "base_salary_n": 321,
+          "median": 300000.0,
+          "base_median": 175000.0,
+          "delta": 125000.0,
+          "delta_pct": 71.42857142857143,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "kafka",
+            "postgresql",
+            "python"
+          ],
+          "base_skills": [
+            "postgresql",
+            "python"
+          ],
+          "added_skill": "kafka",
+          "freq": 141,
+          "base_freq": 1306,
+          "salary_n": 26,
+          "base_salary_n": 321,
+          "median": 300000.0,
+          "base_median": 175000.0,
+          "delta": 125000.0,
+          "delta_pct": 71.42857142857143,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "asyncio",
+            "fastapi",
+            "python"
+          ],
+          "base_skills": [
+            "fastapi",
+            "python"
+          ],
+          "added_skill": "asyncio",
+          "freq": 49,
+          "base_freq": 508,
+          "salary_n": 21,
+          "base_salary_n": 149,
+          "median": 300000.0,
+          "base_median": 175000.0,
+          "delta": 125000.0,
+          "delta_pct": 71.42857142857143,
+          "eligible": true
+        }
+      ],
+      "top_losses": [
+        {
+          "k": 3,
+          "skills": [
+            "git",
+            "html",
+            "python"
+          ],
+          "base_skills": [
+            "git",
+            "python"
+          ],
+          "added_skill": "html",
+          "freq": 35,
+          "base_freq": 905,
+          "salary_n": 20,
+          "base_salary_n": 260,
+          "median": 57500.0,
+          "base_median": 135000.0,
+          "delta": -77500.0,
+          "delta_pct": -57.407407407407405,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "git",
+            "javascript",
+            "python"
+          ],
+          "base_skills": [
+            "git",
+            "python"
+          ],
+          "added_skill": "javascript",
+          "freq": 83,
+          "base_freq": 905,
+          "salary_n": 29,
+          "base_salary_n": 260,
+          "median": 70000.0,
+          "base_median": 135000.0,
+          "delta": -65000.0,
+          "delta_pct": -48.148148148148145,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "django framework",
+            "javascript",
+            "python"
+          ],
+          "base_skills": [
+            "django framework",
+            "python"
+          ],
+          "added_skill": "javascript",
+          "freq": 79,
+          "base_freq": 722,
+          "salary_n": 22,
+          "base_salary_n": 203,
+          "median": 90000.0,
+          "base_median": 140000.0,
+          "delta": -50000.0,
+          "delta_pct": -35.714285714285715,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "javascript",
+            "python",
+            "sql"
+          ],
+          "base_skills": [
+            "python",
+            "sql"
+          ],
+          "added_skill": "javascript",
+          "freq": 65,
+          "base_freq": 775,
+          "salary_n": 29,
+          "base_salary_n": 222,
+          "median": 100000.0,
+          "base_median": 150000.0,
+          "delta": -50000.0,
+          "delta_pct": -33.33333333333333,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "css",
+            "javascript",
+            "python"
+          ],
+          "base_skills": [
+            "javascript",
+            "python"
+          ],
+          "added_skill": "css",
+          "freq": 42,
+          "base_freq": 225,
+          "salary_n": 20,
+          "base_salary_n": 61,
+          "median": 67500.0,
+          "base_median": 100000.0,
+          "delta": -32500.0,
+          "delta_pct": -32.5,
+          "eligible": true
+        }
+      ],
+      "top_gains_absolute": [
+        {
+          "k": 3,
+          "skills": [
+            "asyncio",
+            "postgresql",
+            "python"
+          ],
+          "base_skills": [
+            "postgresql",
+            "python"
+          ],
+          "added_skill": "asyncio",
+          "freq": 68,
+          "base_freq": 1306,
+          "salary_n": 36,
+          "base_salary_n": 321,
+          "median": 345000.0,
+          "base_median": 175000.0,
+          "delta": 170000.0,
+          "delta_pct": 97.14285714285714,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "fastapi",
+            "python",
+            "rabbitmq"
+          ],
+          "base_skills": [
+            "fastapi",
+            "python"
+          ],
+          "added_skill": "rabbitmq",
+          "freq": 71,
+          "base_freq": 508,
+          "salary_n": 20,
+          "base_salary_n": 149,
+          "median": 320000.0,
+          "base_median": 175000.0,
+          "delta": 145000.0,
+          "delta_pct": 82.85714285714286,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "clickhouse",
+            "postgresql",
+            "python"
+          ],
+          "base_skills": [
+            "postgresql",
+            "python"
+          ],
+          "added_skill": "clickhouse",
+          "freq": 99,
+          "base_freq": 1306,
+          "salary_n": 29,
+          "base_salary_n": 321,
+          "median": 300000.0,
+          "base_median": 175000.0,
+          "delta": 125000.0,
+          "delta_pct": 71.42857142857143,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "kafka",
+            "postgresql",
+            "python"
+          ],
+          "base_skills": [
+            "postgresql",
+            "python"
+          ],
+          "added_skill": "kafka",
+          "freq": 141,
+          "base_freq": 1306,
+          "salary_n": 26,
+          "base_salary_n": 321,
+          "median": 300000.0,
+          "base_median": 175000.0,
+          "delta": 125000.0,
+          "delta_pct": 71.42857142857143,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "asyncio",
+            "fastapi",
+            "python"
+          ],
+          "base_skills": [
+            "fastapi",
+            "python"
+          ],
+          "added_skill": "asyncio",
+          "freq": 49,
+          "base_freq": 508,
+          "salary_n": 21,
+          "base_salary_n": 149,
+          "median": 300000.0,
+          "base_median": 175000.0,
+          "delta": 125000.0,
+          "delta_pct": 71.42857142857143,
+          "eligible": true
+        }
+      ],
+      "top_losses_absolute": [
+        {
+          "k": 3,
+          "skills": [
+            "git",
+            "html",
+            "python"
+          ],
+          "base_skills": [
+            "git",
+            "python"
+          ],
+          "added_skill": "html",
+          "freq": 35,
+          "base_freq": 905,
+          "salary_n": 20,
+          "base_salary_n": 260,
+          "median": 57500.0,
+          "base_median": 135000.0,
+          "delta": -77500.0,
+          "delta_pct": -57.407407407407405,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "git",
+            "javascript",
+            "python"
+          ],
+          "base_skills": [
+            "git",
+            "python"
+          ],
+          "added_skill": "javascript",
+          "freq": 83,
+          "base_freq": 905,
+          "salary_n": 29,
+          "base_salary_n": 260,
+          "median": 70000.0,
+          "base_median": 135000.0,
+          "delta": -65000.0,
+          "delta_pct": -48.148148148148145,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "django framework",
+            "javascript",
+            "python"
+          ],
+          "base_skills": [
+            "django framework",
+            "python"
+          ],
+          "added_skill": "javascript",
+          "freq": 79,
+          "base_freq": 722,
+          "salary_n": 22,
+          "base_salary_n": 203,
+          "median": 90000.0,
+          "base_median": 140000.0,
+          "delta": -50000.0,
+          "delta_pct": -35.714285714285715,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "javascript",
+            "python",
+            "sql"
+          ],
+          "base_skills": [
+            "python",
+            "sql"
+          ],
+          "added_skill": "javascript",
+          "freq": 65,
+          "base_freq": 775,
+          "salary_n": 29,
+          "base_salary_n": 222,
+          "median": 100000.0,
+          "base_median": 150000.0,
+          "delta": -50000.0,
+          "delta_pct": -33.33333333333333,
+          "eligible": true
+        },
+        {
+          "k": 3,
+          "skills": [
+            "javascript",
+            "postgresql",
+            "python"
+          ],
+          "base_skills": [
+            "postgresql",
+            "python"
+          ],
+          "added_skill": "javascript",
+          "freq": 114,
+          "base_freq": 1306,
+          "salary_n": 28,
+          "base_salary_n": 321,
+          "median": 130000.0,
+          "base_median": 175000.0,
+          "delta": -45000.0,
+          "delta_pct": -25.71428571428571,
+          "eligible": true
+        }
+      ]
+    }
+  },
+  "regions": [
+    {
+      "region": "Москва",
+      "vacancies": 1910,
+      "with_skills": 1432,
+      "usable_salary_n": 381,
+      "median": 200000.0,
+      "q25": 150000.0,
+      "q75": 252000.0,
+      "known_salary_share": 0.19947643979057592,
+      "known_salary_pct": 19.94764397905759
+    },
+    {
+      "region": "Санкт-Петербург",
+      "vacancies": 525,
+      "with_skills": 403,
+      "usable_salary_n": 144,
+      "median": 150000.0,
+      "q25": 100000.0,
+      "q75": 200000.0,
+      "known_salary_share": 0.2742857142857143,
+      "known_salary_pct": 27.42857142857143
+    },
+    {
+      "region": "Екатеринбург",
+      "vacancies": 152,
+      "with_skills": 122,
+      "usable_salary_n": 45,
+      "median": 150000.0,
+      "q25": 100000.0,
+      "q75": 200000.0,
+      "known_salary_share": 0.29605263157894735,
+      "known_salary_pct": 29.605263157894733
+    }
+  ],
+  "regional_skills": [
+    {
+      "region": "Москва",
+      "k": 1,
+      "skills": [
+        "python"
+      ],
+      "frequency": 1361,
+      "vacancies": 1910,
+      "share": 0.712565445026178,
+      "share_pct": 71.2565445026178,
+      "salary_n": 302,
+      "median": 200000.0
+    },
+    {
+      "region": "Москва",
+      "k": 1,
+      "skills": [
+        "postgresql"
+      ],
+      "frequency": 641,
+      "vacancies": 1910,
+      "share": 0.3356020942408377,
+      "share_pct": 33.56020942408377,
+      "salary_n": 149,
+      "median": 200000.0
+    },
+    {
+      "region": "Москва",
+      "k": 1,
+      "skills": [
+        "docker"
+      ],
+      "frequency": 446,
+      "vacancies": 1910,
+      "share": 0.23350785340314137,
+      "share_pct": 23.350785340314136,
+      "salary_n": 103,
+      "median": 215000.0
+    },
+    {
+      "region": "Москва",
+      "k": 1,
+      "skills": [
+        "git"
+      ],
+      "frequency": 396,
+      "vacancies": 1910,
+      "share": 0.20732984293193718,
+      "share_pct": 20.732984293193716,
+      "salary_n": 108,
+      "median": 180000.0
+    },
+    {
+      "region": "Москва",
+      "k": 1,
+      "skills": [
+        "sql"
+      ],
+      "frequency": 384,
+      "vacancies": 1910,
+      "share": 0.20104712041884817,
+      "share_pct": 20.104712041884817,
+      "salary_n": 98,
+      "median": 197500.0
+    },
+    {
+      "region": "Москва",
+      "k": 2,
+      "skills": [
+        "postgresql",
+        "python"
+      ],
+      "frequency": 615,
+      "vacancies": 1910,
+      "share": 0.3219895287958115,
+      "share_pct": 32.19895287958115,
+      "salary_n": 139,
+      "median": 200000.0
+    },
+    {
+      "region": "Москва",
+      "k": 2,
+      "skills": [
+        "docker",
+        "python"
+      ],
+      "frequency": 413,
+      "vacancies": 1910,
+      "share": 0.2162303664921466,
+      "share_pct": 21.62303664921466,
+      "salary_n": 97,
+      "median": 215000.0
+    },
+    {
+      "region": "Москва",
+      "k": 2,
+      "skills": [
+        "python",
+        "sql"
+      ],
+      "frequency": 374,
+      "vacancies": 1910,
+      "share": 0.19581151832460733,
+      "share_pct": 19.581151832460733,
+      "salary_n": 95,
+      "median": 195000.0
+    },
+    {
+      "region": "Москва",
+      "k": 2,
+      "skills": [
+        "git",
+        "python"
+      ],
+      "frequency": 371,
+      "vacancies": 1910,
+      "share": 0.19424083769633507,
+      "share_pct": 19.42408376963351,
+      "salary_n": 99,
+      "median": 180000.0
+    },
+    {
+      "region": "Москва",
+      "k": 2,
+      "skills": [
+        "linux",
+        "python"
+      ],
+      "frequency": 337,
+      "vacancies": 1910,
+      "share": 0.17643979057591622,
+      "share_pct": 17.643979057591622,
+      "salary_n": 86,
+      "median": 192500.0
+    },
+    {
+      "region": "Москва",
+      "k": 3,
+      "skills": [
+        "docker",
+        "postgresql",
+        "python"
+      ],
+      "frequency": 227,
+      "vacancies": 1910,
+      "share": 0.11884816753926701,
+      "share_pct": 11.884816753926701,
+      "salary_n": 52,
+      "median": 225000.0
+    },
+    {
+      "region": "Москва",
+      "k": 3,
+      "skills": [
+        "git",
+        "postgresql",
+        "python"
+      ],
+      "frequency": 189,
+      "vacancies": 1910,
+      "share": 0.09895287958115183,
+      "share_pct": 9.895287958115183,
+      "salary_n": 48,
+      "median": 190000.0
+    },
+    {
+      "region": "Москва",
+      "k": 3,
+      "skills": [
+        "git",
+        "linux",
+        "python"
+      ],
+      "frequency": 177,
+      "vacancies": 1910,
+      "share": 0.09267015706806282,
+      "share_pct": 9.267015706806282,
+      "salary_n": 60,
+      "median": 180000.0
+    },
+    {
+      "region": "Москва",
+      "k": 3,
+      "skills": [
+        "fastapi",
+        "postgresql",
+        "python"
+      ],
+      "frequency": 163,
+      "vacancies": 1910,
+      "share": 0.08534031413612565,
+      "share_pct": 8.534031413612565,
+      "salary_n": 38,
+      "median": 232500.0
+    },
+    {
+      "region": "Москва",
+      "k": 3,
+      "skills": [
+        "django framework",
+        "postgresql",
+        "python"
+      ],
+      "frequency": 162,
+      "vacancies": 1910,
+      "share": 0.08481675392670157,
+      "share_pct": 8.481675392670157,
+      "salary_n": 34,
+      "median": 177500.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 1,
+      "skills": [
+        "python"
+      ],
+      "frequency": 391,
+      "vacancies": 525,
+      "share": 0.7447619047619047,
+      "share_pct": 74.47619047619047,
+      "salary_n": 111,
+      "median": 140000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 1,
+      "skills": [
+        "postgresql"
+      ],
+      "frequency": 193,
+      "vacancies": 525,
+      "share": 0.3676190476190476,
+      "share_pct": 36.76190476190476,
+      "salary_n": 57,
+      "median": 165000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 1,
+      "skills": [
+        "git"
+      ],
+      "frequency": 130,
+      "vacancies": 525,
+      "share": 0.24761904761904763,
+      "share_pct": 24.761904761904763,
+      "salary_n": 50,
+      "median": 125000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 1,
+      "skills": [
+        "docker"
+      ],
+      "frequency": 106,
+      "vacancies": 525,
+      "share": 0.2019047619047619,
+      "share_pct": 20.19047619047619,
+      "salary_n": 28,
+      "median": 137500.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 1,
+      "skills": [
+        "linux"
+      ],
+      "frequency": 103,
+      "vacancies": 525,
+      "share": 0.1961904761904762,
+      "share_pct": 19.61904761904762,
+      "salary_n": 27,
+      "median": 135000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 2,
+      "skills": [
+        "postgresql",
+        "python"
+      ],
+      "frequency": 190,
+      "vacancies": 525,
+      "share": 0.3619047619047619,
+      "share_pct": 36.19047619047619,
+      "salary_n": 55,
+      "median": 170000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 2,
+      "skills": [
+        "git",
+        "python"
+      ],
+      "frequency": 125,
+      "vacancies": 525,
+      "share": 0.23809523809523808,
+      "share_pct": 23.809523809523807,
+      "salary_n": 49,
+      "median": 120000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 2,
+      "skills": [
+        "docker",
+        "python"
+      ],
+      "frequency": 103,
+      "vacancies": 525,
+      "share": 0.1961904761904762,
+      "share_pct": 19.61904761904762,
+      "salary_n": 27,
+      "median": 135000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 2,
+      "skills": [
+        "linux",
+        "python"
+      ],
+      "frequency": 99,
+      "vacancies": 525,
+      "share": 0.18857142857142858,
+      "share_pct": 18.857142857142858,
+      "salary_n": 26,
+      "median": 135000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 2,
+      "skills": [
+        "python",
+        "sql"
+      ],
+      "frequency": 91,
+      "vacancies": 525,
+      "share": 0.17333333333333334,
+      "share_pct": 17.333333333333336,
+      "salary_n": 26,
+      "median": 140000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 3,
+      "skills": [
+        "docker",
+        "postgresql",
+        "python"
+      ],
+      "frequency": 69,
+      "vacancies": 525,
+      "share": 0.13142857142857142,
+      "share_pct": 13.142857142857142,
+      "salary_n": 17,
+      "median": 135000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 3,
+      "skills": [
+        "git",
+        "postgresql",
+        "python"
+      ],
+      "frequency": 69,
+      "vacancies": 525,
+      "share": 0.13142857142857142,
+      "share_pct": 13.142857142857142,
+      "salary_n": 25,
+      "median": 140000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 3,
+      "skills": [
+        "django framework",
+        "postgresql",
+        "python"
+      ],
+      "frequency": 66,
+      "vacancies": 525,
+      "share": 0.12571428571428572,
+      "share_pct": 12.571428571428573,
+      "salary_n": 18,
+      "median": 150000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 3,
+      "skills": [
+        "postgresql",
+        "python",
+        "redis"
+      ],
+      "frequency": 60,
+      "vacancies": 525,
+      "share": 0.11428571428571428,
+      "share_pct": 11.428571428571429,
+      "salary_n": 20,
+      "median": 200000.0
+    },
+    {
+      "region": "Санкт-Петербург",
+      "k": 3,
+      "skills": [
+        "git",
+        "linux",
+        "python"
+      ],
+      "frequency": 50,
+      "vacancies": 525,
+      "share": 0.09523809523809523,
+      "share_pct": 9.523809523809524,
+      "salary_n": 18,
+      "median": 132500.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 1,
+      "skills": [
+        "python"
+      ],
+      "frequency": 114,
+      "vacancies": 152,
+      "share": 0.75,
+      "share_pct": 75.0,
+      "salary_n": 31,
+      "median": 150000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 1,
+      "skills": [
+        "postgresql"
+      ],
+      "frequency": 57,
+      "vacancies": 152,
+      "share": 0.375,
+      "share_pct": 37.5,
+      "salary_n": 17,
+      "median": 150000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 1,
+      "skills": [
+        "git"
+      ],
+      "frequency": 43,
+      "vacancies": 152,
+      "share": 0.28289473684210525,
+      "share_pct": 28.289473684210524,
+      "salary_n": 16,
+      "median": 109000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 1,
+      "skills": [
+        "django framework"
+      ],
+      "frequency": 30,
+      "vacancies": 152,
+      "share": 0.19736842105263158,
+      "share_pct": 19.736842105263158,
+      "salary_n": 6,
+      "median": 110000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 1,
+      "skills": [
+        "linux"
+      ],
+      "frequency": 28,
+      "vacancies": 152,
+      "share": 0.18421052631578946,
+      "share_pct": 18.421052631578945,
+      "salary_n": 11,
+      "median": 100000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 2,
+      "skills": [
+        "postgresql",
+        "python"
+      ],
+      "frequency": 55,
+      "vacancies": 152,
+      "share": 0.3618421052631579,
+      "share_pct": 36.18421052631579,
+      "salary_n": 15,
+      "median": 150000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 2,
+      "skills": [
+        "git",
+        "python"
+      ],
+      "frequency": 39,
+      "vacancies": 152,
+      "share": 0.2565789473684211,
+      "share_pct": 25.657894736842106,
+      "salary_n": 12,
+      "median": 104000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 2,
+      "skills": [
+        "django framework",
+        "python"
+      ],
+      "frequency": 30,
+      "vacancies": 152,
+      "share": 0.19736842105263158,
+      "share_pct": 19.736842105263158,
+      "salary_n": 6,
+      "median": 110000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 2,
+      "skills": [
+        "linux",
+        "python"
+      ],
+      "frequency": 26,
+      "vacancies": 152,
+      "share": 0.17105263157894737,
+      "share_pct": 17.105263157894736,
+      "salary_n": 9,
+      "median": 100000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 2,
+      "skills": [
+        "docker",
+        "python"
+      ],
+      "frequency": 25,
+      "vacancies": 152,
+      "share": 0.16447368421052633,
+      "share_pct": 16.447368421052634,
+      "salary_n": 4,
+      "median": 154000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 3,
+      "skills": [
+        "git",
+        "postgresql",
+        "python"
+      ],
+      "frequency": 22,
+      "vacancies": 152,
+      "share": 0.14473684210526316,
+      "share_pct": 14.473684210526317,
+      "salary_n": 5,
+      "median": 108000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 3,
+      "skills": [
+        "django framework",
+        "postgresql",
+        "python"
+      ],
+      "frequency": 19,
+      "vacancies": 152,
+      "share": 0.125,
+      "share_pct": 12.5,
+      "salary_n": 3,
+      "median": 110000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 3,
+      "skills": [
+        "postgresql",
+        "python",
+        "sql"
+      ],
+      "frequency": 16,
+      "vacancies": 152,
+      "share": 0.10526315789473684,
+      "share_pct": 10.526315789473683,
+      "salary_n": 4,
+      "median": 187500.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 3,
+      "skills": [
+        "docker",
+        "postgresql",
+        "python"
+      ],
+      "frequency": 15,
+      "vacancies": 152,
+      "share": 0.09868421052631579,
+      "share_pct": 9.868421052631579,
+      "salary_n": 2,
+      "median": 104000.0
+    },
+    {
+      "region": "Екатеринбург",
+      "k": 3,
+      "skills": [
+        "git",
+        "linux",
+        "python"
+      ],
+      "frequency": 12,
+      "vacancies": 152,
+      "share": 0.07894736842105263,
+      "share_pct": 7.894736842105263,
+      "salary_n": 4,
+      "median": 105000.0
+    }
+  ],
+  "regional_denominator": "all selected vacancies in the region",
+  "salary_effect_interpretation": "association, not a causal effect"
+}

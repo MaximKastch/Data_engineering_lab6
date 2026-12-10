@@ -1,0 +1,152 @@
+[
+  {
+    "partition": {
+      "published_month": 649
+    },
+    "spec_id": 1,
+    "record_count": 462,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 414283,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 19:14:03.802000",
+    "last_updated_snapshot_id": 4109701464324582170
+  },
+  {
+    "partition": {
+      "published_month": 647
+    },
+    "spec_id": 1,
+    "record_count": 257,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 241822,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 19:14:03.802000",
+    "last_updated_snapshot_id": 4109701464324582170
+  },
+  {
+    "partition": {
+      "published_month": 650
+    },
+    "spec_id": 1,
+    "record_count": 568,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 539772,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 19:14:03.802000",
+    "last_updated_snapshot_id": 4109701464324582170
+  },
+  {
+    "partition": {
+      "published_month": 656
+    },
+    "spec_id": 1,
+    "record_count": 584,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 576796,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 19:14:03.802000",
+    "last_updated_snapshot_id": 4109701464324582170
+  },
+  {
+    "partition": {
+      "published_month": 655
+    },
+    "spec_id": 1,
+    "record_count": 800,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 760356,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 19:14:03.802000",
+    "last_updated_snapshot_id": 4109701464324582170
+  },
+  {
+    "partition": {
+      "published_month": 654
+    },
+    "spec_id": 1,
+    "record_count": 426,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 415904,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 19:14:03.802000",
+    "last_updated_snapshot_id": 4109701464324582170
+  },
+  {
+    "partition": {
+      "published_month": 648
+    },
+    "spec_id": 1,
+    "record_count": 194,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 193738,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 19:14:03.802000",
+    "last_updated_snapshot_id": 4109701464324582170
+  },
+  {
+    "partition": {
+      "published_month": 652
+    },
+    "spec_id": 1,
+    "record_count": 252,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 260673,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 19:14:03.802000",
+    "last_updated_snapshot_id": 4109701464324582170
+  },
+  {
+    "partition": {
+      "published_month": 651
+    },
+    "spec_id": 1,
+    "record_count": 182,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 212598,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 19:14:03.802000",
+    "last_updated_snapshot_id": 4109701464324582170
+  },
+  {
+    "partition": {
+      "published_month": 653
+    },
+    "spec_id": 1,
+    "record_count": 169,
+    "file_count": 1,
+    "total_data_file_size_in_bytes": 181204,
+    "position_delete_record_count": 0,
+    "position_delete_file_count": 0,
+    "equality_delete_record_count": 0,
+    "equality_delete_file_count": 0,
+    "last_updated_at": "2026-12-10 19:14:03.802000",
+    "last_updated_snapshot_id": 4109701464324582170
+  }
+]

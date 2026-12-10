@@ -1,0 +1,22 @@
+{
+  "repository_url": "https://github.com/MaximKastch/Data_engineering_lab6",
+  "variant": "2. Программист, разработчик на Python",
+  "role_filter": "Программист, разработчик",
+  "name_pattern": "python",
+  "source_csv": "data/it_vacancies_2024.csv",
+  "hw3_directory": "results",
+  "lakehouse_directory": "lakehouse",
+  "results_directory": "results",
+  "spark_master": "local[2]",
+  "spark_driver_memory": "2g",
+  "shuffle_partitions": 4,
+  "reference_date": "2026-12-10",
+  "gross_tax_rate": 0.13,
+  "salary_min": 10000,
+  "salary_max": 2000000,
+  "old_salary_threshold": 30,
+  "new_salary_threshold": 10,
+  "fx_start": "2023-12-01",
+  "fx_end": "2024-12-31",
+  "fx_currencies": {"USD": "R01235", "EUR": "R01239", "KZT": "R01335"}
+}

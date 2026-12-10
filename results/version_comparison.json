@@ -1,0 +1,32 @@
+[
+  {
+    "k": 1,
+    "stacks": 1269,
+    "visible_at_30": 42,
+    "visible_at_10": 100,
+    "new_visible_medians": 58,
+    "count_changes": 0,
+    "salary_count_changes": 0,
+    "existing_median_changes": 0
+  },
+  {
+    "k": 2,
+    "stacks": 17801,
+    "visible_at_30": 155,
+    "visible_at_10": 524,
+    "new_visible_medians": 369,
+    "count_changes": 0,
+    "salary_count_changes": 0,
+    "existing_median_changes": 0
+  },
+  {
+    "k": 3,
+    "stacks": 115118,
+    "visible_at_30": 215,
+    "visible_at_10": 1090,
+    "new_visible_medians": 875,
+    "count_changes": 0,
+    "salary_count_changes": 0,
+    "existing_median_changes": 0
+  }
+]

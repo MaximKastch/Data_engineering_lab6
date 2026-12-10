@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "archives": [
+    "lab6_submission.zip",
+    "lab6_lakehouse.zip"
+  ],
+  "crc32_verified": true,
+  "lakehouse_manifest_sha256_verified": true
+}

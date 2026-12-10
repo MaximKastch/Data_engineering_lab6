@@ -1,0 +1,95 @@
+test_portable_prefix_restores_snapshots_without_original_paths (test_lakehouse.IcebergSnapshotTests.test_portable_prefix_restores_snapshots_without_original_paths) ... .venv\Lib\site-packages\pyiceberg\expressions\parser.py:72: PyparsingDeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+.venv\Lib\site-packages\pyiceberg\expressions\parser.py:85: PyparsingDeprecationWarning: 'escChar' argument is deprecated, use 'esc_char'
+  quoted_identifier = QuotedString('"', escChar="\\", unquoteResults=True)
+.venv\Lib\site-packages\pyiceberg\expressions\parser.py:85: PyparsingDeprecationWarning: 'unquoteResults' argument is deprecated, use 'unquote_results'
+  quoted_identifier = QuotedString('"', escChar="\\", unquoteResults=True)
+.venv\Lib\site-packages\pyiceberg\table\metadata.py:365: PydanticDeprecatedSince212: Using `@model_validator` with mode='after' on a classmethod is deprecated. Instead, use an instance method. See the documentation at https://docs.pydantic.dev/2.12/concepts/validators/#model-after-validator. Deprecated in Pydantic V2.12 to be removed in V3.0.
+  @model_validator(mode="after")
+.venv\Lib\site-packages\pyiceberg\table\metadata.py:494: PydanticDeprecatedSince212: Using `@model_validator` with mode='after' on a classmethod is deprecated. Instead, use an instance method. See the documentation at https://docs.pydantic.dev/2.12/concepts/validators/#model-after-validator. Deprecated in Pydantic V2.12 to be removed in V3.0.
+  @model_validator(mode="after")
+.venv\Lib\site-packages\pyiceberg\table\metadata.py:498: PydanticDeprecatedSince212: Using `@model_validator` with mode='after' on a classmethod is deprecated. Instead, use an instance method. See the documentation at https://docs.pydantic.dev/2.12/concepts/validators/#model-after-validator. Deprecated in Pydantic V2.12 to be removed in V3.0.
+  @model_validator(mode="after")
+.venv\Lib\site-packages\pyiceberg\table\metadata.py:502: PydanticDeprecatedSince212: Using `@model_validator` with mode='after' on a classmethod is deprecated. Instead, use an instance method. See the documentation at https://docs.pydantic.dev/2.12/concepts/validators/#model-after-validator. Deprecated in Pydantic V2.12 to be removed in V3.0.
+  @model_validator(mode="after")
+.venv\Lib\site-packages\pyiceberg\table\metadata.py:506: PydanticDeprecatedSince212: Using `@model_validator` with mode='after' on a classmethod is deprecated. Instead, use an instance method. See the documentation at https://docs.pydantic.dev/2.12/concepts/validators/#model-after-validator. Deprecated in Pydantic V2.12 to be removed in V3.0.
+  @model_validator(mode="after")
+.venv\Lib\site-packages\pyiceberg\table\metadata.py:538: PydanticDeprecatedSince212: Using `@model_validator` with mode='after' on a classmethod is deprecated. Instead, use an instance method. See the documentation at https://docs.pydantic.dev/2.12/concepts/validators/#model-after-validator. Deprecated in Pydantic V2.12 to be removed in V3.0.
+  @model_validator(mode="after")
+.venv\Lib\site-packages\pyiceberg\table\metadata.py:542: PydanticDeprecatedSince212: Using `@model_validator` with mode='after' on a classmethod is deprecated. Instead, use an instance method. See the documentation at https://docs.pydantic.dev/2.12/concepts/validators/#model-after-validator. Deprecated in Pydantic V2.12 to be removed in V3.0.
+  @model_validator(mode="after")
+.venv\Lib\site-packages\pyiceberg\table\metadata.py:546: PydanticDeprecatedSince212: Using `@model_validator` with mode='after' on a classmethod is deprecated. Instead, use an instance method. See the documentation at https://docs.pydantic.dev/2.12/concepts/validators/#model-after-validator. Deprecated in Pydantic V2.12 to be removed in V3.0.
+  @model_validator(mode="after")
+.venv\Lib\site-packages\pyiceberg\table\metadata.py:550: PydanticDeprecatedSince212: Using `@model_validator` with mode='after' on a classmethod is deprecated. Instead, use an instance method. See the documentation at https://docs.pydantic.dev/2.12/concepts/validators/#model-after-validator. Deprecated in Pydantic V2.12 to be removed in V3.0.
+  @model_validator(mode="after")
+ok
+test_tag_preserves_previous_data_after_overwrite (test_lakehouse.IcebergSnapshotTests.test_tag_preserves_previous_data_after_overwrite) ... ok
+The system cannot find the path specified.
+26/12/10 23:45:27 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/10 23:45:27 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+test_duplicate_identity_is_quarantined (test_lakehouse.SparkTransformationTests.test_duplicate_identity_is_quarantined) ... python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2244, family=2, type=1, proto=0, laddr=('127.0.0.1', 56204), raddr=('127.0.0.1', 56203)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_exact_even_median_and_combinations_without_permutations (test_lakehouse.SparkTransformationTests.test_exact_even_median_and_combinations_without_permutations) ... python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=988, family=2, type=1, proto=0, laddr=('127.0.0.1', 55493), raddr=('127.0.0.1', 55492)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_gross_forex_weekend_and_skill_normalization (test_lakehouse.SparkTransformationTests.test_gross_forex_weekend_and_skill_normalization) ... python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2096, family=2, type=1, proto=0, laddr=('127.0.0.1', 61408), raddr=('127.0.0.1', 61407)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_invalid_values_do_not_become_zero_or_remove_vacancies (test_lakehouse.SparkTransformationTests.test_invalid_values_do_not_become_zero_or_remove_vacancies) ... python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2304, family=2, type=1, proto=0, laddr=('127.0.0.1', 61410), raddr=('127.0.0.1', 61409)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_reference_csv_json_quotes_and_commas_reconcile (test_lakehouse.SparkTransformationTests.test_reference_csv_json_quotes_and_commas_reconcile) ... python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2324, family=2, type=1, proto=0, laddr=('127.0.0.1', 61412), raddr=('127.0.0.1', 61411)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2336, family=2, type=1, proto=0, laddr=('127.0.0.1', 61414), raddr=('127.0.0.1', 61413)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_spark_reads_pyiceberg_table_and_tag_with_spaces_in_path (test_lakehouse.SparkTransformationTests.test_spark_reads_pyiceberg_table_and_tag_with_spaces_in_path) ... python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2096, family=2, type=1, proto=0, laddr=('127.0.0.1', 61416), raddr=('127.0.0.1', 61415)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2344, family=2, type=1, proto=0, laddr=('127.0.0.1', 61418), raddr=('127.0.0.1', 61417)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2096, family=2, type=1, proto=0, laddr=('127.0.0.1', 61420), raddr=('127.0.0.1', 61419)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_threshold_uses_salary_count_and_is_inclusive (test_lakehouse.SparkTransformationTests.test_threshold_uses_salary_count_and_is_inclusive) ... python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2340, family=2, type=1, proto=0, laddr=('127.0.0.1', 61422), raddr=('127.0.0.1', 61421)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=1164, family=2, type=1, proto=0, laddr=('127.0.0.1', 61424), raddr=('127.0.0.1', 61423)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2260, family=2, type=1, proto=0, laddr=('127.0.0.1', 61426), raddr=('127.0.0.1', 61425)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=1164, family=2, type=1, proto=0, laddr=('127.0.0.1', 61054), raddr=('127.0.0.1', 61053)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2320, family=2, type=1, proto=0, laddr=('127.0.0.1', 61056), raddr=('127.0.0.1', 61055)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2324, family=2, type=1, proto=0, laddr=('127.0.0.1', 61058), raddr=('127.0.0.1', 61057)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2344, family=2, type=1, proto=0, laddr=('127.0.0.1', 61060), raddr=('127.0.0.1', 61059)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+python/Lib\socket.py:777: ResourceWarning: unclosed <socket.socket fd=2260, family=2, type=1, proto=0, laddr=('127.0.0.1', 61062), raddr=('127.0.0.1', 61061)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 23.804s
+
+OK
+ERROR: Access denied

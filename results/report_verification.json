@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "format": "DOCX",
+  "only_one_report": true,
+  "font": "Times New Roman",
+  "body_font_size_pt": 14,
+  "table_font_size_pt": 12,
+  "line_spacing": 1.5,
+  "plain_table_grid": true,
+  "tables": 10,
+  "all_text_black": true,
+  "no_headers_or_footers": true,
+  "no_long_dashes_in_report": true,
+  "no_machine_paths": true,
+  "authorship_check": "passed",
+  "repository_link": "https://github.com/MaximKastch/Data_engineering_lab6",
+  "repository_hyperlink_verified": true
+}

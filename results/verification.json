@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checks": {
+    "bronze_all_columns_are_strings": true,
+    "bronze_row_count": true,
+    "silver_month_partition_transform": true,
+    "silver_row_count": true,
+    "all_data_files_are_parquet": true,
+    "hw3_tag_snapshot": true,
+    "current_snapshot": true,
+    "hw3_row_count": true,
+    "hw3_threshold": true,
+    "hw3_null_medians_policy": true,
+    "current_row_count": true,
+    "current_threshold": true,
+    "current_null_medians_policy": true,
+    "hw3_compatibility": true,
+    "frequency_reconciliation": true
+  }
+}

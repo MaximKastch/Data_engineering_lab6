@@ -1,0 +1,80 @@
+{
+  "mode": "saved_hw3_csv",
+  "original_csv_available_locally": true,
+  "rows": 134188,
+  "combination_counts": {
+    "1": 1269,
+    "2": 17801,
+    "3": 115118
+  },
+  "saved_summary_top_10_checks": [
+    {
+      "skills": [
+        "python"
+      ],
+      "matches": true
+    },
+    {
+      "skills": [
+        "postgresql"
+      ],
+      "matches": true
+    },
+    {
+      "skills": [
+        "git"
+      ],
+      "matches": true
+    },
+    {
+      "skills": [
+        "docker"
+      ],
+      "matches": true
+    },
+    {
+      "skills": [
+        "sql"
+      ],
+      "matches": true
+    },
+    {
+      "skills": [
+        "django framework"
+      ],
+      "matches": true
+    },
+    {
+      "skills": [
+        "linux"
+      ],
+      "matches": true
+    },
+    {
+      "skills": [
+        "fastapi"
+      ],
+      "matches": true
+    },
+    {
+      "skills": [
+        "redis"
+      ],
+      "matches": true
+    },
+    {
+      "skills": [
+        "django"
+      ],
+      "matches": true
+    }
+  ],
+  "all_saved_summary_checks_passed": true,
+  "original_min_salary_n": 20,
+  "reference_sha256": "0525132554cf1b0570e8841e5df09914ec9fae2caf677d7e74095ae64728d2f3",
+  "hw3_code_sha256": {
+    "common.py": "2441e46f61922625ffe8b090c11e58620ae68b39fa9d3f1ff884ee140a54512d",
+    "analysis.py": "fde70036659421030bbef98eafabe4c5e0dc5b752bf45b04b4dc785144373149"
+  },
+  "explanation": "Использован сохранённый полный CSV статистики ЛР3."
+}

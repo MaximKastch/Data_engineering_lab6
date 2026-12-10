@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "restored_at_a_different_path": true,
+  "old_gold_rows": 134188,
+  "new_gold_rows": 134188,
+  "silver_rows": 3894,
+  "relocation": {
+    "rebased": true,
+    "manifest_files": 32,
+    "manifest_lists": 32,
+    "metadata_json_files": 36,
+    "lakehouse_uri": ".runtime/archive-check-d0jz6h8i/lakehouse"
+  }
+}

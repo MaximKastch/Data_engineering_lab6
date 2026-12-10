@@ -1,0 +1,217 @@
+{
+  "status": "completed",
+  "variant": "2. Программист, разработчик на Python",
+  "source_sha256": "303db922b541e4440906f5a7e8be32fb55e8808f950ffddb8c272f1548212a65",
+  "source_bytes": 847619384,
+  "bronze_rows": 229388,
+  "spark_bronze_rows": 229388,
+  "silver_rows": 3894,
+  "gold_rows": 134188,
+  "quality": {
+    "selected_rows": 3894,
+    "valid_rows": 3894,
+    "empty_skills": 908,
+    "usable_net_salaries": 1445,
+    "hw3_salaries": 912,
+    "converted_gross": 461,
+    "converted_foreign": 114,
+    "checks": [
+      {
+        "check": "required_fields",
+        "failures": 0,
+        "action": "quarantine",
+        "reason": "source, положительный vacancy_id, name и role обязательны: иначе теряется идентичность вакансии."
+      },
+      {
+        "check": "publication_date",
+        "failures": 0,
+        "action": "quarantine",
+        "reason": "Дата публикации должна распознаться и не быть позже контрольной даты; ловит ошибки формата и будущие записи."
+      },
+      {
+        "check": "snapshot_date",
+        "failures": 393,
+        "action": "warning",
+        "reason": "Хронология snapshot_date относительно published_at проверяется отдельно; это вспомогательное поле с неуточнённой семантикой, поэтому аномалия не удаляет вакансию."
+      },
+      {
+        "check": "unique_vacancy",
+        "failures": 0,
+        "action": "quarantine",
+        "reason": "Пара source + vacancy_id уникальна: повторная строка завысила бы частоты и вес зарплаты."
+      },
+      {
+        "check": "skills_structure",
+        "failures": 0,
+        "action": "quarantine",
+        "reason": "Массив навыков отсортирован, уникален, не содержит пустых строк и не увеличился относительно исходных токенов."
+      },
+      {
+        "check": "salary_bounds",
+        "failures": 0,
+        "action": "salary_null",
+        "reason": "Указанные границы конечны, положительны и from <= to; иначе середина интервала не имеет смысла."
+      },
+      {
+        "check": "gross_known",
+        "failures": 0,
+        "action": "salary_null",
+        "reason": "При наличии суммы gross должен быть true/false: неизвестный налоговый статус нельзя угадывать."
+      },
+      {
+        "check": "currency_rate",
+        "failures": 0,
+        "action": "salary_null",
+        "reason": "Для указанной суммы нужен положительный курс на дату публикации, а не будущий курс."
+      },
+      {
+        "check": "salary_range",
+        "failures": 1,
+        "action": "salary_null",
+        "reason": "Рассчитанная рублёвая зарплата на руки находится в диапазоне 10 000-2 000 000; ловит ошибки масштаба и единиц."
+      }
+    ]
+  },
+  "hw3_reconciliation": {
+    "reference": {
+      "mode": "saved_hw3_csv",
+      "original_csv_available_locally": true,
+      "rows": 134188,
+      "combination_counts": {
+        "1": 1269,
+        "2": 17801,
+        "3": 115118
+      },
+      "saved_summary_top_10_checks": [
+        {
+          "skills": [
+            "python"
+          ],
+          "matches": true
+        },
+        {
+          "skills": [
+            "postgresql"
+          ],
+          "matches": true
+        },
+        {
+          "skills": [
+            "git"
+          ],
+          "matches": true
+        },
+        {
+          "skills": [
+            "docker"
+          ],
+          "matches": true
+        },
+        {
+          "skills": [
+            "sql"
+          ],
+          "matches": true
+        },
+        {
+          "skills": [
+            "django framework"
+          ],
+          "matches": true
+        },
+        {
+          "skills": [
+            "linux"
+          ],
+          "matches": true
+        },
+        {
+          "skills": [
+            "fastapi"
+          ],
+          "matches": true
+        },
+        {
+          "skills": [
+            "redis"
+          ],
+          "matches": true
+        },
+        {
+          "skills": [
+            "django"
+          ],
+          "matches": true
+        }
+      ],
+      "all_saved_summary_checks_passed": true,
+      "original_min_salary_n": 20,
+      "reference_sha256": "0525132554cf1b0570e8841e5df09914ec9fae2caf677d7e74095ae64728d2f3",
+      "hw3_code_sha256": {
+        "common.py": "2441e46f61922625ffe8b090c11e58620ae68b39fa9d3f1ff884ee140a54512d",
+        "analysis.py": "fde70036659421030bbef98eafabe4c5e0dc5b752bf45b04b4dc785144373149"
+      },
+      "explanation": "Использован сохранённый полный CSV статистики ЛР3."
+    },
+    "compatibility_mismatches": 0,
+    "stacks_compared": 134188,
+    "frequency_mismatches": 0,
+    "changed_salary_counts": 26898,
+    "changed_medians": 368,
+    "explanation": [
+      "Частоты сопоставляются на одной выборке и при одинаковой нормализации навыков.",
+      "Совместимый расчёт использует только RUR/RUB и gross=false, как в ЛР3; сравниваются все стеки и точные медианы до порога.",
+      "Основная витрина добавляет пересчитанные gross и валютные зарплаты; значения вне диапазона качества исключаются только из медиан.",
+      "В ЛР3 порог 20 использовался для ранжирования прироста зарплаты; в этой работе версии явно имеют пороги 30 и 10."
+    ]
+  },
+  "version_comparison": [
+    {
+      "k": 1,
+      "stacks": 1269,
+      "visible_at_30": 42,
+      "visible_at_10": 100,
+      "new_visible_medians": 58,
+      "count_changes": 0,
+      "salary_count_changes": 0,
+      "existing_median_changes": 0
+    },
+    {
+      "k": 2,
+      "stacks": 17801,
+      "visible_at_30": 155,
+      "visible_at_10": 524,
+      "new_visible_medians": 369,
+      "count_changes": 0,
+      "salary_count_changes": 0,
+      "existing_median_changes": 0
+    },
+    {
+      "k": 3,
+      "stacks": 115118,
+      "visible_at_30": 215,
+      "visible_at_10": 1090,
+      "new_visible_medians": 875,
+      "count_changes": 0,
+      "salary_count_changes": 0,
+      "existing_median_changes": 0
+    }
+  ],
+  "hw3_snapshot_id": 8927739503685102403,
+  "current_snapshot_id": 9085027146360999196,
+  "gold_snapshot_count": 3,
+  "pyiceberg_tag_read_verified": true,
+  "spark_sql_direct_iceberg_reads_verified": true,
+  "duration_seconds": 27.91,
+  "executed_at": "2026-12-10T22:14:15.971160+03:00",
+  "reference_date": "2026-12-10",
+  "python": "3.11.9",
+  "java": "17.0.21.1",
+  "versions": {
+    "pyspark": "3.5.7",
+    "pyiceberg": "0.10.0",
+    "pyarrow": "20.0.0",
+    "pandas": "2.2.3",
+    "sqlalchemy": "2.0.44"
+  }
+}

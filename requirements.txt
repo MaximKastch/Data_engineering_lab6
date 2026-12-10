@@ -1,0 +1,10 @@
+pyspark==3.5.7
+pyiceberg[pyarrow,sql-sqlite]==0.10.0
+pyarrow==20.0.0
+pandas==2.2.3
+numpy==1.26.4
+sqlalchemy==2.0.44
+pydantic==2.12.3
+python-dateutil==2.9.0.post0
+fastavro==1.12.1
+python-docx==1.2.0

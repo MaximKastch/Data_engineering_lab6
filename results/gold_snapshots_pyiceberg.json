@@ -1,0 +1,161 @@
+[
+  {
+    "committed_at": "2026-12-10 19:14:12.365000",
+    "snapshot_id": 8927739503685102403,
+    "parent_id": null,
+    "operation": "append",
+    "manifest_list": "lakehouse/warehouse/gold/skill_salaries/metadata/snap-8927739503685102403-0-8423a177-496b-4798-8c21-11e9e0adb867.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "622763"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "134188"
+      ],
+      [
+        "salary.threshold",
+        "30"
+      ],
+      [
+        "lab.version",
+        "hw3"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "134188"
+      ],
+      [
+        "total-files-size",
+        "622763"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-10 19:14:12.389000",
+    "snapshot_id": 4659467627469869653,
+    "parent_id": 8927739503685102403,
+    "operation": "delete",
+    "manifest_list": "lakehouse/warehouse/gold/skill_salaries/metadata/snap-4659467627469869653-0-ffe9131b-dfae-4d93-9595-22d231cdf684.avro",
+    "summary": [
+      [
+        "removed-files-size",
+        "622763"
+      ],
+      [
+        "deleted-data-files",
+        "1"
+      ],
+      [
+        "deleted-records",
+        "134188"
+      ],
+      [
+        "salary.threshold",
+        "10"
+      ],
+      [
+        "lab.version",
+        "threshold10"
+      ],
+      [
+        "total-data-files",
+        "0"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "0"
+      ],
+      [
+        "total-files-size",
+        "0"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  },
+  {
+    "committed_at": "2026-12-10 19:14:12.441000",
+    "snapshot_id": 9085027146360999196,
+    "parent_id": 4659467627469869653,
+    "operation": "append",
+    "manifest_list": "lakehouse/warehouse/gold/skill_salaries/metadata/snap-9085027146360999196-0-e831c5b0-1bfd-4b7d-b391-43ed8dcc1eb4.avro",
+    "summary": [
+      [
+        "added-files-size",
+        "626240"
+      ],
+      [
+        "added-data-files",
+        "1"
+      ],
+      [
+        "added-records",
+        "134188"
+      ],
+      [
+        "salary.threshold",
+        "10"
+      ],
+      [
+        "lab.version",
+        "threshold10"
+      ],
+      [
+        "total-data-files",
+        "1"
+      ],
+      [
+        "total-delete-files",
+        "0"
+      ],
+      [
+        "total-records",
+        "134188"
+      ],
+      [
+        "total-files-size",
+        "626240"
+      ],
+      [
+        "total-position-deletes",
+        "0"
+      ],
+      [
+        "total-equality-deletes",
+        "0"
+      ]
+    ]
+  }
+]
